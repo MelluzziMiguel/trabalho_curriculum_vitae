@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+/* tirando as configurações padrão do navegador */
+}
+
+body * {
+    font-family: "Inter", sans-serif;
+}
+
+
+body {
+    width: 60%;
+    margin: auto;
+}
+
+/*--- parte azul lado direito da tela ---*/
+
+header {
+    background-color: rgb(72, 136, 196);
+    width: 220px;
+    margin: 20px 0 0 0;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: left;
+}
+
+/*---------- foto e nome ---------*/
+
+.intro {
+    flex-direction: column;
+    text-align: center;
+}
+
+.intro img {
+    width: 150px;
+    align-items: center;
+    border-radius: 100px;
+}
+
+.intro h1 {
+    text-align: center;
+}
+
+/* informações de contato */
+
+.profile h2 {
+    margin: 20px 0 0 15px;
+}
+
+.profile ul {
+    margin: 15px 0 15px 15px;
+    list-style: none;
+}
+
+hr {
+    background-color: blue;
+}
+
+/* --- informações centrais da página ---- */
+
+.container h2 {
+    margin: 20px 0 0 15px;
+}
+
+.container p {
+    margin: 15px 0 15px 15px;
+}
+
+.container ul {
+    margin: 15px 0 15px 30px;
+}
+
+footer {
+    text-align: center;
+    
+}
